@@ -908,14 +908,6 @@ tbody tr:hover td { background: rgba(198,255,61,.035); }
 /* Spaziatura adattiva */
 .griglia { gap: 20px; }
 .piccola .carta { padding: 20px; }
-@media (max-width: 700px) {
-  .carta { padding: 21px; border-radius: 18px; }
-  .legge { padding: 15px 16px; }
-  .evidenza { padding: 17px 19px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .carta, .legge, .caso, .scheda, .fonti a { transition: none; }
-}
 
 
 /* Team di lavoro in apertura */
@@ -945,8 +937,4 @@ tbody tr:hover td { background: rgba(198,255,61,.035); }
 .team-lavoro p span {
     color: var(--corallo);
     padding: 0 5px;
-}
-@media (max-width: 700px) {
-    .team-lavoro { margin-bottom: 24px; padding: 13px 16px; }
-    .team-lavoro p span { padding: 0 2px; }
 }
